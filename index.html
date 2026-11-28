@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SwiftDrop Logistics — Fast, reliable same-day dispatch, e-commerce fulfillment, and inter-state cargo delivery across Abuja and Lagos." />
+  <title>SwiftDrop Logistics | Fast Dispatch in Abuja & Lagos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Header & Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo" aria-label="SwiftDrop Logistics Home">
+        <span class="logo-icon">⚡</span>
+        <span class="logo-text">Swift<strong>Drop</strong></span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#coverage" class="nav-link">Coverage</a></li>
+          <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="#estimator" class="btn btn-primary nav-cta">Book Dispatch</a>
+      </nav>
+
+      <button
+        class="hamburger"
+        id="hamburger"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section + Quick Delivery Price Estimator -->
+    <section class="hero" id="estimator">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="badge">
+            <span class="pulse-dot"></span> Active Dispatch Riders in Abuja &amp; Lagos
+          </div>
+          <h1>
+            Same-Day Delivery Without the <span class="highlight">Excuses.</span>
+          </h1>
+          <p class="hero-subtitle">
+            Real-time tracked dispatch riders, e-commerce fulfillment, and secure cargo movement across Wuse, Maitama, Gwarinpa, Lekki, Ikeja, and Victoria Island.
+          </p>
+
+          <div class="hero-metrics">
+            <div class="metric">
+              <strong>45 mins</strong>
+              <span>Avg. Pickup Time</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric">
+              <strong>99.4%</strong>
+              <span>On-Time Rate</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric">
+              <strong>15k+</strong>
+              <span>Monthly Parcels</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Delivery Price Estimator Widget -->
+        <aside class="estimator-card" aria-labelledby="estimator-title">
+          <div class="card-header">
+            <h2 id="estimator-title">Instant Rate Estimator</h2>
+            <p>Calculate your delivery fee in Naira (₦) immediately.</p>
+          </div>
+
+          <form id="rateForm" novalidate>
+            <div class="form-group">
+              <label for="routeType">Delivery Route</label>
+              <select id="routeType" name="routeType">
+                <option value="abuja-intra">Within Abuja (Wuse, Garki, Gwarinpa, Kubwa)</option>
+                <option value="lagos-mainland">Lagos Mainland (Ikeja, Yaba, Surulere, Festac)</option>
+                <option value="lagos-island">Lagos Island / Cross-Bridge (Lekki, VI, Ajah)</option>
+                <option value="interstate">Inter-City Express (Abuja ⇄ Lagos)</option>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="packageWeight">Weight (kg)</label>
+                <input
+                  type="number"
+                  id="packageWeight"
+                  name="packageWeight"
+                  min="0.5"
+                  max="500"
+                  step="0.5"
+                  value="2"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="deliverySpeed">Urgency</label>
+                <select id="deliverySpeed" name="deliverySpeed">
+                  <option value="standard">Standard (Same Day)</option>
+                  <option value="express">Priority Express (Under 2 hrs)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="price-display" aria-live="polite">
+              <div class="price-label">
+                <span>Estimated Delivery Fee</span>
+                <small id="rateBreakdown">Base fare + 2kg weight tier</small>
+              </div>
+              <div class="price-value" id="estimatedPrice">₦2,500</div>
+            </div>
+
+            <a
+              href="https://wa.me/2348007943837?text=Hello%20SwiftDrop%2C%20I%20would%20like%20to%20book%20a%20dispatch."
+              target="_blank"
+              rel="noopener noreferrer"
+              id="bookViaWhatsapp"
+              class="btn btn-primary btn-full"
+            >
+              Book This Rate on WhatsApp &rarr;
+            </a>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 3-Column Services Section -->
+    <section class="services section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">What We Do</span>
+          <h2>Logistics Tailored for Nigerian Speed</h2>
+          <p>Whether you're sending a single document across town or fulfilling 200 daily vendor orders, our fleet keeps your business moving.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon">🏍️</div>
+            <h3>Same-Day Bike Dispatch</h3>
+            <p>
+              Agile 200cc dispatch bikes built to beat Lagos Third Mainland traffic and Abuja expressway rush hours. Live GPS link shared with sender and receiver.
+            </p>
+            <ul class="service-features">
+              <li>Door-to-door pickup in 45 mins</li>
+              <li>OTP verification on drop-off</li>
+              <li>Up to 15kg box capacity</li>
+            </ul>
+          </article>
+
+          <article class="service-card featured-card">
+            <div class="card-badge">Most Popular</div>
+            <div class="service-icon">📦</div>
+            <h3>E-Commerce &amp; Vendor Fulfillment</h3>
+            <p>
+              Built for Instagram, WhatsApp, and Shopify merchants. We handle daily bulk pickups, Pay-on-Delivery (PoD) remittance, and branded customer notifications.
+            </p>
+            <ul class="service-features">
+              <li>Same-day PoD bank settlement</li>
+              <li>Dedicated account rider</li>
+              <li>Discounted multi-drop rates</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">🚐</div>
+            <h3>Van &amp; Inter-City Cargo</h3>
+            <p>
+              Need to move fragile electronics, wholesale inventory, or commercial goods? Our enclosed mini-vans and Abuja–Lagos air/road cargo lines keep freight protected.
+            </p>
+            <ul class="service-features">
+              <li>Goods-in-Transit (GIT) insured</li>
+              <li>24–48 hr Abuja ⇄ Lagos delivery</li>
+              <li>Corporate monthly invoicing</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Coverage Hubs Strip -->
+    <section class="coverage" id="coverage">
+      <div class="container coverage-grid">
+        <div class="hub-box">
+          <h3>📍 Abuja Operational Hub</h3>
+          <p>Plot 412 Adetokunbo Ademola Crescent, Wuse 2, Abuja. Covering Maitama, Garki, Utako, Jabi, Gwarinpa, Lugbe &amp; Kubwa.</p>
+        </div>
+        <div class="hub-box">
+          <h3>📍 Lagos Operational Hub</h3>
+          <p>18 Admiralty Way, Lekki Phase 1 &amp; 42 Allen Avenue, Ikeja. Full Mainland &amp; Island coverage including Yaba, Surulere, VI &amp; Ajah.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Trust & Testimonials Section -->
+    <section class="testimonials section" id="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Trusted by 1,200+ Businesses</span>
+          <h2>Backed by Vendors &amp; Operations Leads</h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <blockquote class="testimonial-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="quote">
+              "Before SwiftDrop, late riders were costing my skincare brand repeat customers in Lekki and Ikeja. Now our orders land the same afternoon and PoD transfers hit our account before 7 PM."
+            </p>
+            <footer class="author">
+              <div class="avatar">CA</div>
+              <div>
+                <strong>Chidinma Adeyemi</strong>
+                <span>Founder, GlowCraft Lagos</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="quote">
+              "We dispatch legal documents and hardware equipment daily between Wuse 2, Central Area, and Gwarinpa. Their riders are polite, uniformed, and actually pick up their calls."
+            </p>
+            <footer class="author">
+              <div class="avatar">IM</div>
+              <div>
+                <strong>Ibrahim Musa</strong>
+                <span>Ops Manager, NexaTech Abuja</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="quote">
+              "Moving restock cartons from our Lagos warehouse to our Abuja showroom used to take a whole week. SwiftDrop gets it there in 24 hours without a single dented box."
+            </p>
+            <footer class="author">
+              <div class="avatar">TO</div>
+              <div>
+                <strong>Tunde Okafor</strong>
+                <span>Supply Lead, UrbanKicks NG</span>
+              </div>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Corporate Dispatch Form -->
+    <section class="contact section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-tag">Get in Touch</span>
+          <h2>Schedule a Pickup or Request a Corporate Account</h2>
+          <p>
+            Have bulk daily deliveries or a time-sensitive package? Fill out the dispatch request form and our Abuja or Lagos control room will call you within 10 minutes.
+          </p>
+
+          <ul class="contact-details">
+            <li>
+              <strong>Dispatch Desk:</strong> +234 (0) 800 SWIFTDROP
+            </li>
+            <li>
+              <strong>Email:</strong> dispatch@swiftdroplogistics.ng
+            </li>
+            <li>
+              <strong>Operating Hours:</strong> Mon – Sat: 7:00 AM – 8:00 PM
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="fullName">Full Name or Business Name *</label>
+            <input type="text" id="fullName" name="fullName" placeholder="e.g. Zainab Balogun / ZB Stores" />
+            <small class="error-msg" id="nameError"></small>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone">Nigerian Phone Number *</label>
+              <input type="tel" id="phone" name="phone" placeholder="e.g. 0803 123 4567" />
+              <small class="error-msg" id="phoneError"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="city">Pickup City *</label>
+              <select id="city" name="city">
+                <option value="">Select City...</option>
+                <option value="Abuja">Abuja (FCT)</option>
+                <option value="Lagos">Lagos State</option>
+              </select>
+              <small class="error-msg" id="cityError"></small>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" placeholder="you@company.ng" />
+            <small class="error-msg" id="emailError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Pickup &amp; Drop-off Details *</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              placeholder="Include pickup area, destination area, and item type..."
+            ></textarea>
+            <small class="error-msg" id="messageError"></small>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Send Dispatch Request</button>
+
+          <div class="form-feedback" id="formFeedback" role="alert" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <span class="logo-icon">⚡</span>
+          <span class="logo-text">Swift<strong>Drop</strong></span>
+        </a>
+        <p>Reliable last-mile and inter-city logistics engineered for Abuja &amp; Lagos businesses.</p>
+      </div>
+      <p class="copyright">&copy; <span id="currentYear"></span> SwiftDrop Logistics Nigeria Ltd. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Order Button -->
+  <a
+    href="https://wa.me/2348007943837?text=Hello%20SwiftDrop%20Logistics!%20I%20want%20to%20request%20a%20dispatch%20rider."
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Order via WhatsApp"
+  >
+    <svg viewBox="0 0 32 32" width="26" height="26" fill="currentColor" aria-hidden="true">
+      <path d="M16.004 3.2c-7.06 0-12.8 5.74-12.8 12.8 0 2.256.588 4.458 1.706 6.4L3.1 28.9l6.678-1.752a12.74 12.74 0 0 0 6.226 1.622h.006c7.058 0 12.798-5.74 12.798-12.8 0-3.42-1.332-6.636-3.75-9.054A12.716 12.716 0 0 0 16.004 3.2zm0 23.412h-.004a10.62 10.62 0 0 1-5.414-1.482l-.388-.23-3.962 1.04 1.058-3.862-.252-.402a10.606 10.606 0 0 1-1.626-5.676c0-5.862 4.77-10.632 10.636-10.632 2.84 0 5.51 1.106 7.518 3.116a10.566 10.566 0 0 1 3.114 7.52c0 5.864-4.772 10.634-10.636 10.634zm5.834-7.964c-.32-.16-1.892-.934-2.186-1.04-.292-.106-.506-.16-.72.16-.212.32-.824 1.04-1.01 1.254-.186.212-.372.24-.692.08-.32-.16-1.35-.498-2.572-1.588-.95-.848-1.592-1.896-1.778-2.216-.186-.32-.02-.492.14-.652.144-.144.32-.372.48-.56.16-.186.212-.32.32-.532.106-.214.052-.4-.026-.56-.08-.16-.72-1.734-.986-2.374-.26-.624-.524-.54-.72-.55l-.614-.01c-.214 0-.56.08-.854.4-.292.32-1.12 1.094-1.12 2.668s1.146 3.094 1.306 3.308c.16.212 2.256 3.444 5.466 4.83.764.33 1.36.526 1.824.674.766.244 1.464.21 2.016.126.614-.092 1.892-.774 2.158-1.52.266-.746.266-1.386.186-1.52-.08-.134-.292-.214-.612-.374z"/>
+    </svg>
+    <span>Order on WhatsApp</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
